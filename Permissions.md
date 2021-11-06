@@ -3,9 +3,9 @@
 
 # Plugin perms
 
-aun.admin - Allows all admin command
-aun.info - Get information about running version of AuroraUniverse
-aun.edittown - Bypass every town check
+- aun.admin - Allows all admin command
+- aun.info - Get information about running version of AuroraUniverse
+- aun.edittown - Bypass every town check
 
 # Town perms
 
