@@ -5,8 +5,8 @@
 
 - aun.admin - Allows all admin command
 - aun.info - Get information about running version of AuroraUniverse
-- aun.towninfo- Get information about town by /t <name>
-- aun.residentinfo- Get information about town by /aun res <name>
+- aun.towninfo- Get information about town by /t [name]
+- aun.residentinfo- Get information about town by /aun res [name]
 - aun.edittown - Bypass every town check
 
 # Town perms
