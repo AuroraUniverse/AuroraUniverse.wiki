@@ -19,6 +19,11 @@
 - /t gui
 - /t toggle <pvp, mobs, explosions>
 
+# Auction commands
+
+- /ah - open auction GUI
+- /ah <price> - publish item on auction 
+
 # Nations
 - /n new <name>
 - /n delete
