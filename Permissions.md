@@ -37,6 +37,12 @@ town.* - All town commands
 - town.set.group
 - town.set.mayor
 
+## Auction
+
+- town.auction.use - use /ah command
+- town.auction.sell - sell on auction (/ah sell)
+- town.auction.buy 
+- town.auction.create - build auction structure in town and delete it
 
 ## Toggle
 
