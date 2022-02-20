@@ -1,38 +1,38 @@
 # Town commands (t, town, auntown)
-- /t new <name>
+- /t new `name`
 - /t delete
-- /t invite <name>
+- /t invite `name`
 - /t spawn
 - /t list
 - /t rename
 - /t claim
 - /t unclaim
 - /t leave
-- /t deposit <amount>
-- /t withdraw <amount>
-- /t set <spawn, perm, tax, mayor, etc.>
-- /t outpost <number>
+- /t deposit `amount`
+- /t withdraw `amount`
+- /t set `spawn, perm, tax, mayor, etc.`
+- /t outpost `number`
 - /t region <info, give, reset, add, kick>
-- /t kick <name>
-- /t invite <name>
-- /t accept <town name>
+- /t kick `name`
+- /t invite `name`
+- /t accept `town name`
 - /t gui
-- /t toggle <pvp, mobs, explosions>
+- /t toggle `pvp, mobs, explosions`
 
 # Auction commands
 
 - /ah - open auction GUI
-- /ah <price> - publish item on auction 
+- /ah `price` - publish item on auction 
 
 # Nations
-- /n new <name>
+- /n new `name`
 - /n delete
-- /n invite <town>
-- /n kick <town>
+- /n invite `town`
+- /n kick `town`
 - /n leave
 - /n spawn
-- /n accept <nation>
-- /n tax <amount>
+- /n accept `nation`
+- /n tax `amount`
 
 # Economy
 - /money give
