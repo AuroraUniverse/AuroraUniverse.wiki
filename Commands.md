@@ -50,3 +50,18 @@
 - /money take
 - /money pay
 - /money balance
+
+# Admin commands
+
+- /aun reload
+- /aun newday
+- /aun debug
+- /aun stalin - Spawns Stalin
+- /aun save-all
+- /aun save-struct
+- /aun dhand
+
+# Residents command
+
+- /aun res `nickname` - Player information
+- /aun res `nickname` `+rep - rep` - Change reputation of resident
