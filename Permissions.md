@@ -19,6 +19,7 @@ town.* - All town commands
 - town.leave
 - town.deposit
 - town.withdraw
+- town.embargo
 - town.claim
 - town.unclaim
 - town.renaim
