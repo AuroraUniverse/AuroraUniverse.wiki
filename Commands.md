@@ -7,6 +7,7 @@
 - /t rename
 - /t claim
 - /t unclaim
+- /t embargo <add, remove>
 - /t leave
 - /t deposit `amount`
 - /t withdraw `amount`
@@ -29,6 +30,8 @@
 - /n delete
 - /n invite `town`
 - /n kick `town`
+- /n deposit
+- /n withdraw
 - /n leave
 - /n spawn
 - /n accept `nation`
