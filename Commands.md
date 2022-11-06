@@ -23,6 +23,10 @@
 # Chat
 
 - /chat ignore `global local town nation`
+- /lc - local chat
+- /g - global chat
+- /tc - town chat
+- /nc - nation chat
 
 # Auction commands
 
