@@ -20,6 +20,10 @@
 - /t gui
 - /t toggle `pvp, mobs, explosions`
 
+# Chat
+
+- /chat ignore `global local town nation`
+
 # Auction commands
 
 - /ah - open auction GUI
