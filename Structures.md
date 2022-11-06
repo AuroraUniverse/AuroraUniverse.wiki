@@ -1,3 +1,6 @@
+Warning: structures one store data for blocks and theirs states.
+
+
 There is a complete guide how create your own structure.
 
 1. Build your structure
@@ -10,3 +13,4 @@ There is a complete guide how create your own structure.
 8. You can test structure, by paste command /aun struct <name>
 
 Done! Now you can create custom AuroraUniverse structures!
+
