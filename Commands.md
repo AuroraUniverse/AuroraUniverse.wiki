@@ -31,7 +31,8 @@
 # Auction commands
 
 - /ah - open auction GUI
-- /ah `price` - publish item on auction 
+- /ah sell `price` - publish item on auction 
+- /ah inv
 
 # Nations
 - /n new `name`
@@ -44,6 +45,7 @@
 - /n spawn
 - /n accept `nation`
 - /n tax `amount`
+- /n rename `name`
 
 # Economy
 - /money give
